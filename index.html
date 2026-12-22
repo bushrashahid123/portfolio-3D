@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1b0f0a" />
+  <title>Bushra Shahid — Software Engineering Student &amp; Aspiring Developer</title>
+  <meta name="description" content="Portfolio of Bushra Shahid — 2nd-year Software Engineering student, aspiring developer, and former educator with 3 years of teaching experience." />
+
+  <!-- Google Fonts: Editorial Serif, Clean Sans, Monospace, Signature -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="120" tabindex="0">
+
+  <!-- ==================== TOP NAVIGATION ==================== -->
+  <header class="site-header fixed-top" id="topHeader">
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark">
+      <div class="container-xl nav-shell">
+        <a class="navbar-brand brand-wordmark" href="#hero">bushra<span class="brand-dot">.</span></a>
+
+        <button class="navbar-toggler border-0 shadow-none ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+          <ul class="navbar-nav align-items-lg-center gap-lg-4 my-3 my-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#journey">Journey</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <a class="nav-cta d-none d-lg-inline-flex" href="#contact" data-bs-toggle="modal" data-bs-target="#resumeModal">Resume</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ==================== 1. HERO — LAYERED 3D STAGE ==================== -->
+    <section id="hero" class="hero-section scene">
+      <canvas id="starfield" aria-hidden="true"></canvas>
+      <div class="container-xl">
+        <div class="hero-frame">
+          <div class="hero-stage" id="heroStage">
+
+            <!-- Far-left card, cut off by the edge (like the template) -->
+            <div class="layer hc hc-0" data-depth="46" aria-hidden="true">
+              <div class="float-wrap" style="--dl:-1s"><div class="shot pj pj-light"><small>COURSEWORK</small><b>OOP · DSA<br />DBMS</b><em>In progress</em></div></div>
+            </div>
+
+            <!-- Card 1: ivory web page with two photos -->
+            <div class="layer hc hc-1" data-depth="34" aria-hidden="true">
+              <div class="float-wrap"><div class="shot pj pj-light"><small>PROJECT · 2026</small><b>3D Portfolio Website</b><img src="assets/img/project-portfolio.webp" width="720" height="405" alt="" /></div></div>
+            </div>
+
+            <!-- Card 2: dark PORTFOLIO card (sits behind the portrait) -->
+            <div class="layer hc hc-2" data-depth="-150" aria-hidden="true">
+              <div class="float-wrap" style="--dl:-2s"><div class="shot pj pj-back"><span>WEB</span><span>DEV</span></div></div>
+            </div>
+
+            <!-- Card 3: plum card with face (the template's red card) -->
+            <div class="layer hc hc-3" data-depth="58" aria-hidden="true">
+              <div class="float-wrap" style="--dl:-4s"><div class="shot pj pj-clay"><small>TRAINING · HUNAR FOUNDATION</small><b>Responsive Web Development</b><p><i>HTML5</i><i>CSS3</i><i>JavaScript</i><i>Bootstrap</i><i>jQuery</i></p><em>In progress</em></div></div>
+            </div>
+
+            <!-- Card 4: small dark card with tags -->
+            <div class="layer hc hc-4" data-depth="20" aria-hidden="true">
+              <div class="float-wrap" style="--dl:-3s"><div class="shot pj pj-dark"><small>GOOGLE · COURSERA</small><b>Applied AI &amp; Prompting</b><em>Completed</em></div></div>
+            </div>
+
+            <!-- Cut-out portrait in front of the cards -->
+            <div class="layer hl-portrait" data-depth="-4">
+              <div class="portrait-halo"></div>
+              <div class="portrait-rise"><img src="assets/img/bushra.webp" width="824" height="1850" alt="Bushra Shahid in a brown hijab and camel long coat" class="portrait-img" /></div>
+            </div>
+
+            <!-- Name + role -->
+            <div class="hero-copy">
+              <p class="hero-kicker">HI, I'M</p>
+              <h1 class="hero-name"><span class="first">Bushra</span><span class="last">Shahid</span></h1>
+              <p class="hero-role">Software Engineering Student &amp; <span class="hl">Aspiring Developer</span></p>
+              <a class="btn-pill-light" href="#journey"><span class="arrow"><i class="fa-solid fa-arrow-right"></i></span>See my journey</a>
+            </div>
+
+            <p class="hero-tag">
+              Three years in a classroom taught me to <span class="hl">explain things clearly</span> and stay patient. I bring that to every line of code I write.
+              <span class="sig">Bushra</span>
+            </p>
+            <div class="hero-side mono">LEARNING IN PUBLIC · KARACHI · 2026</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT — ARCH + STATS ==================== -->
+    <section id="about" class="about-section scene" data-tilt>
+      <div class="plane container-xl">
+        <div class="arch-grid">
+          <div class="metric metric-tl reveal-up"><div class="metric-number">3+ <span>Yrs</span></div><p class="metric-caption">PROFESSIONAL TEACHING &amp; CLASSROOM LEADERSHIP (2022–2025)</p></div>
+          <div class="metric metric-tr reveal-up"><div class="metric-number">100<span>%</span></div><p class="metric-caption">ATTENDANCE IN TCF INSET TRAINING (CONTENT &amp; PEDAGOGY 2024)</p></div>
+
+          <div class="arch-stage reveal-up">
+            <div class="arch-flipper" id="archCard" role="button" tabindex="0" aria-label="Flip the arch card">
+              <div class="arch-face arch-front">
+                <span class="arch-micro">WHY ME</span>
+                <h2 class="arch-quote">Code that is <em>clear</em> to the people who use it</h2>
+                <p class="arch-small">A <span class="hl">fast learner</span> who is punctual, works well in a team and takes direction well.</p>
+                <div class="arch-signature">Bushra</div>
+                <span class="arch-hint"><i class="fa-solid fa-rotate me-1"></i> Hover or tap to flip</span>
+              </div>
+              <div class="arch-face arch-back">
+                <span class="arch-micro">INTERNSHIP READY</span>
+                <h3 class="arch-back-title">Structured,<br /><em>reliable</em><br />problem-solver</h3>
+                <p class="arch-small">2nd-year Software Engineering student combining CS fundamentals with 3 years of disciplined teaching and communication.</p>
+                <div class="arch-back-pills"><span>OOP</span><span>DSA</span><span>DBMS</span><span>Web</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="metric metric-bl reveal-up"><div class="metric-number">5<span> Certs</span></div><p class="metric-caption">COMPLETED GOOGLE &amp; COURSERA CERTIFICATIONS</p></div>
+          <div class="metric metric-br reveal-up"><div class="metric-number">2nd <span>Yr</span></div><p class="metric-caption">BACHELOR OF SOFTWARE ENGINEERING · SEEKING INTERNSHIP</p></div>
+        </div>
+
+        <div class="about-copy reveal-up">
+          <div class="about-arch"><img src="assets/img/bushra.webp" width="824" height="1850" loading="lazy" alt="Bushra Shahid" /></div>
+          <div class="about-text">
+          <div>
+            <span class="section-eyebrow"><span class="dot-accent"></span> ABOUT ME</span>
+            <h2 class="about-headline">I'm <span class="name-hl">Bushra Shahid</span>, turning classroom patience into <em>structured, reliable</em> software.</h2>
+          </div>
+          <div>
+            <p>Currently in my <span class="hl">2nd year of the Bachelor of Software Engineering</span> (2023–Present), I am building strong roots in Object-Oriented Programming, Data Structures &amp; Algorithms and Database Management Systems, alongside web development training at Hunar Foundation.</p>
+            <p>Before moving into software, I spent <span class="hl">three years as a Primary School Teacher</span> at The Citizens Foundation (Deena Munawar Mistry Campus, Karachi), sharpening communication, patience, multitasking and teamwork.</p>
+            <div class="about-meta">
+              <div><span>LOCATION</span>Karachi, Pakistan</div>
+              <div><span>TIMELINE</span>2023 – Present</div>
+              <div><span>LANGUAGES</span>Urdu · English</div>
+            </div>
+          </div>
+          </div>
+        </div>
+        <div class="scroll-hint mono">Scroll to open the door</div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. WORK — 3D COVERFLOW ==================== -->
+    <section id="work" class="work-section scene" data-tilt>
+      <div class="plane container-xl">
+        <div class="section-top">
+          <span class="section-eyebrow"><span class="dot-accent"></span> SELECTED EXPERIENCE &amp; JOURNEY</span>
+          <div class="flow-count"><b id="workCount">01</b> / 05</div>
+        </div>
+
+        <div class="flow" id="workFlow" tabindex="0" aria-label="Experience carousel. Use left and right arrow keys.">
+          <div class="flow-track" id="workStage">
+
+            <article class="work-slide" data-index="0">
+              <div class="work-card-surface surface-ivory">
+                <div class="surface-header"><span class="surface-pill"><i class="fa-solid fa-chalkboard-user me-1"></i> TCF · 2022–2025</span><span class="surface-code">KOLACHI, KARACHI</span></div>
+                <div class="surface-mockup">
+                  <div class="mock-sidebar"><span class="mock-logo">TCF Campus</span><div class="mock-line w-75"></div><div class="mock-line w-50"></div><div class="mock-line w-65"></div></div>
+                  <div class="mock-main">
+                    <small>Deena Munawar Mistry Campus</small>
+                    <h5>Primary School Educator &amp; Mentor</h5>
+                    <div class="mock-stats-row">
+                      <div><strong>3 Yrs</strong><span>Experience</span></div>
+                      <div><strong>100%</strong><span>INSET 2024</span></div>
+                      <div><strong>Nominee</strong><span>Best Teacher</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="work-slide" data-index="1">
+              <div class="work-card-surface surface-obsidian">
+                <div class="surface-header"><span class="surface-pill dark"><i class="fa-solid fa-laptop-code me-1"></i> BSSE · 2023–PRESENT</span><span class="surface-code">2ND YEAR</span></div>
+                <div class="surface-mockup dark">
+                  <div class="mock-code-window">
+                    <div class="code-dots"><span></span><span></span><span></span></div>
+                    <code>
+                      <span class="c-blue">class</span> SoftwareStudent {<br />
+                      &nbsp;&nbsp;completed = [<span class="c-green">"Programming Fundamentals"</span>];<br />
+                      &nbsp;&nbsp;inProgress = [<span class="c-cyan">"OOP"</span>, <span class="c-cyan">"DSA"</span>, <span class="c-cyan">"DBMS"</span>];<br />
+                      }
+                    </code>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="work-slide" data-index="2">
+              <div class="work-card-surface surface-slate">
+                <div class="surface-header"><span class="surface-pill"><i class="fa-solid fa-wand-magic-sparkles me-1"></i> GOOGLE · COURSERA</span><span class="surface-code">APPLIED AI</span></div>
+                <div class="surface-mockup">
+                  <div class="mock-ai-grid">
+                    <div class="ai-box"><i class="fa-solid fa-terminal"></i><span>Art of Prompting</span></div>
+                    <div class="ai-box"><i class="fa-solid fa-brain"></i><span>Intro to AI</span></div>
+                    <div class="ai-box"><i class="fa-solid fa-bolt"></i><span>AI Productivity</span></div>
+                    <div class="ai-box"><i class="fa-solid fa-diagram-project"></i><span>Agile PM</span></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="work-slide" data-index="3">
+              <div class="work-card-surface surface-sky">
+                <div class="surface-header"><span class="surface-pill dark"><i class="fa-solid fa-globe me-1"></i> HUNAR FOUNDATION</span><span class="surface-code">IN PROGRESS</span></div>
+                <div class="surface-mockup dark">
+                  <div class="mock-web-preview">
+                    <div class="mock-nav-bar"><span>HTML5</span><span>CSS3</span><span>JS</span><span>Bootstrap</span><span>jQuery</span></div>
+                    <h5>Responsive Web Development</h5>
+                    <p>Building clean, mobile-first interfaces and interactive front-end components.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="work-slide" data-index="4">
+              <div class="work-card-surface surface-blush">
+                <div class="surface-header"><span class="surface-pill dark"><i class="fa-solid fa-award me-1"></i> RECOGNITION</span><span class="surface-code">TCF · 2024–2025</span></div>
+                <div class="surface-mockup dark">
+                  <div class="mock-badges">
+                    <div><i class="fa-solid fa-trophy"></i><strong>Best Annual Teacher</strong><span>Nominee 2024–25</span></div>
+                    <div><i class="fa-solid fa-certificate"></i><strong>Appreciation</strong><span>Core values, May 2024</span></div>
+                    <div><i class="fa-solid fa-user-check"></i><strong>INSET 100%</strong><span>Attendance 2024</span></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="work-caption-bar">
+          <div>
+            <span class="mono-kicker" id="workSlideTag">FEATURED · 01 / 05</span>
+            <h3 class="work-slide-title" id="workSlideTitle">Primary School Teacher</h3>
+          </div>
+          <p class="work-slide-desc" id="workSlideDesc"></p>
+          <div class="work-ctl">
+            <button type="button" class="btn-circ" id="workPrev" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+            <div class="work-dots" id="workDots"></div>
+            <button type="button" class="btn-circ" id="workNext" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PROJECTS / CORE FOCUS ==================== -->
+    <section id="projects" class="core-section scene" data-tilt>
+      <div class="plane container-xl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal-up">
+            <span class="section-eyebrow"><span class="dot-accent"></span> CORE FOCUS &amp; COURSEWORK</span>
+            <h2 class="core-title" id="coreTitle">OOP, DSA &amp;<br />Database Systems</h2>
+            <p class="core-subtitle" id="coreSubtitle"></p>
+            <div class="core-date" id="coreDate"></div>
+            <p class="core-desc" id="coreDesc"></p>
+            <div class="d-flex flex-wrap align-items-center gap-3 mt-4">
+              <button type="button" class="btn-pill-outline" id="coreModalBtn" data-bs-toggle="modal" data-bs-target="#focusModal">VIEW BREAKDOWN <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i></button>
+              <div class="core-switcher">
+                <button type="button" class="core-tab active" data-core="0">01</button>
+                <button type="button" class="core-tab" data-core="1">02</button>
+                <button type="button" class="core-tab" data-core="2">03</button>
+                <button type="button" class="core-tab" data-core="3">04</button>
+              </div>
+            </div>
+            <div class="core-progress-row">
+              <span class="mono-counter" id="coreCounter">01 / 04</span>
+              <div class="core-progress-track"><div class="core-progress-fill" id="coreProgressFill"></div></div>
+            </div>
+          </div>
+          <div class="col-lg-7 reveal-up">
+            <div class="core-preview-stage" id="coreStage">
+              <div class="core-cream-card" id="corePreviewCard">
+                <div class="cream-card-header">
+                  <div class="cream-dots"><span></span><span></span><span></span></div>
+                  <span class="cream-badge" id="coreCardBadge"></span>
+                </div>
+                <div class="cream-card-body" id="coreCardBody"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. SKILLS — LIGHT, FLOATING BUBBLES ==================== -->
+    <section id="skills" class="skills-section scene curve-top" data-tilt data-theme="light">
+      <div class="plane container-xl">
+        <div class="skills-head reveal-up">
+          <div>
+            <span class="section-eyebrow"><span class="dot-accent"></span> SKILLS &amp; STRENGTHS</span>
+            <h2 class="stack-heading">The stack, <em>in your hands</em></h2>
+          </div>
+          <div class="skills-tools">
+            <div class="stack-filter-group" role="group" aria-label="Skill category filter">
+              <button type="button" class="btn-stack-filter active" data-filter="all">All</button>
+              <button type="button" class="btn-stack-filter" data-filter="tech">CS &amp; Web</button>
+              <button type="button" class="btn-stack-filter" data-filter="ai">AI &amp; Tools</button>
+              <button type="button" class="btn-stack-filter" data-filter="soft">Strengths</button>
+            </div>
+            <button type="button" class="btn-stack-reset" id="resetBubbles" title="Drop bubbles again"><i class="fa-solid fa-rotate-right me-1"></i> Drop</button>
+          </div>
+        </div>
+
+        <div class="physics-arena-wrapper reveal-up">
+          <div class="physics-hint"><i class="fa-regular fa-hand-pointer me-1"></i> Drag, toss or tap a bubble</div>
+          <div id="skillsArena" class="skills-arena"></div>
+        </div>
+        <div id="skillDetailBar" class="skill-detail-bar"><span><i class="fa-solid fa-circle-info me-2"></i>Tap any bubble to see where the skill comes from.</span></div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. JOURNEY — BLUE DIAL ==================== -->
+    <section id="journey" class="journey-section scene curve-top" data-tilt data-theme="light">
+      <div class="plane container-xl">
+        <span class="section-eyebrow"><span class="dot-accent"></span> JOURNEY</span>
+        <h2 class="journey-heading">Education and <em>experience</em></h2>
+        <div class="journey-grid">
+          <div class="dial" id="dial">
+            <svg viewBox="0 0 500 500" id="dialSvg" role="group" aria-label="Timeline dial"></svg>
+            <div class="dial-center"><b id="dialYear">2026</b><small id="dialSub">Now</small></div>
+          </div>
+          <div class="journey-body">
+            <div class="swap" id="jSwap">
+              <div class="mono-kicker" id="jTag"></div>
+              <h3 id="jTitle"></h3>
+              <p id="jText"></p>
+              <div class="j-org" id="jOrg"></div>
+              <div class="j-chips" id="jChips"></div>
+            </div>
+            <div class="j-ctl">
+              <button type="button" class="btn-circ light" id="jPrev" aria-label="Previous year"><i class="fa-solid fa-arrow-left"></i></button>
+              <button type="button" class="btn-circ light" id="jNext" aria-label="Next year"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT ==================== -->
+    <section id="contact" class="contact-section curve-top">
+      <div class="container-xl">
+        <div class="contact-card-shell reveal-up">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <span class="section-eyebrow"><span class="dot-accent"></span> LET'S CONNECT</span>
+              <h2 class="contact-heading">Open to <em>software internships</em> &amp; junior roles</h2>
+              <p class="contact-lead"><span class="hl">Fast learner, punctual,</span> and ready to take direction from senior engineers while contributing with reliability and clear communication.</p>
+              <div class="contact-info-list">
+                <div class="contact-info-item">
+                  <div class="info-icon"><i class="fa-regular fa-envelope"></i></div>
+                  <div><small>EMAIL</small>
+                    <div class="d-flex align-items-center gap-2 flex-wrap">
+                      <a href="mailto:bushrashahid732@gmail.com">bushrashahid732@gmail.com</a>
+                      <button type="button" class="btn-copy-inline" data-copy="bushrashahid732@gmail.com" title="Copy email"><i class="fa-regular fa-copy"></i></button>
+                    </div></div>
+                </div>
+                <div class="contact-info-item">
+                  <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                  <div><small>PHONE</small>
+                    <div class="d-flex align-items-center gap-2 flex-wrap">
+                      <a href="tel:03100113842">0310-0113842</a>
+                      <button type="button" class="btn-copy-inline" data-copy="0310-0113842" title="Copy phone"><i class="fa-regular fa-copy"></i></button>
+                    </div></div>
+                </div>
+                <div class="contact-info-item">
+                  <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                  <div><small>LOCATION</small><span>Karachi, Pakistan</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <form id="contactForm" class="contact-form-panel" novalidate>
+                <div class="row g-3">
+                  <div class="col-sm-6"><label for="senderName" class="form-label">Your name</label><input type="text" class="form-control custom-input" id="senderName" placeholder="e.g. Hiring Manager" required /></div>
+                  <div class="col-sm-6"><label for="senderEmail" class="form-label">Email address</label><input type="email" class="form-control custom-input" id="senderEmail" placeholder="name@company.com" required /></div>
+                  <div class="col-12"><label for="senderSubject" class="form-label">Opportunity type</label>
+                    <select class="form-select custom-input" id="senderSubject">
+                      <option value="Software Engineering Internship">Software Engineering Internship</option>
+                      <option value="Front-End / Web Dev Role">Front-End / Web Dev Role</option>
+                      <option value="Project Collaboration">Project Collaboration</option>
+                      <option value="General Inquiry">General Inquiry</option>
+                    </select></div>
+                  <div class="col-12"><label for="senderMessage" class="form-label">Message</label><textarea class="form-control custom-input" id="senderMessage" rows="4" placeholder="Share details about the internship, team or role..." required></textarea></div>
+                  <div class="col-12 d-flex flex-wrap gap-3 align-items-center justify-content-between pt-2">
+                    <button type="submit" class="btn-pill-light small"><span class="arrow"><i class="fa-regular fa-paper-plane"></i></span>Send message</button>
+                    <button type="button" class="btn-pill-outline" data-bs-toggle="modal" data-bs-target="#resumeModal"><i class="fa-regular fa-file-lines me-2"></i>Full resume</button>
+                  </div>
+                </div>
+                <div id="formFeedback" class="form-feedback mt-3 d-none"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div class="footer-brand"><span class="brand-wordmark">Bushra <span class="name-hl">Shahid</span><span class="brand-dot">.</span></span><span class="footer-sub">Software Engineering Student · Karachi</span></div>
+          <div class="footer-links">
+            <a href="mailto:bushrashahid732@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+            <a href="tel:03100113842" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+            <a href="#hero" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MODALS ==================== -->
+  <div class="modal fade" id="focusModal" tabindex="-1" aria-labelledby="focusModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content editorial-modal">
+        <div class="modal-header border-secondary border-opacity-25">
+          <div>
+            <span class="mono-kicker d-block mb-1" id="focusModalTag">BSSE · CORE FOCUS</span>
+            <h4 class="modal-title font-serif-modal" id="focusModalTitle">Details</h4>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="focusModalBody"></div>
+        <div class="modal-footer border-secondary border-opacity-25">
+          <button type="button" class="btn-pill-outline" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="resumeModal" tabindex="-1" aria-labelledby="resumeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content editorial-modal">
+        <div class="modal-header border-secondary border-opacity-25">
+          <div>
+            <span class="mono-kicker d-block mb-1">CURRICULUM VITAE</span>
+            <h4 class="modal-title font-serif-modal" id="resumeModalLabel">Bushra Shahid — Resume Summary</h4>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body resume-modal-body">
+          <div class="resume-header-box mb-4">
+            <h5>BUSHRA SHAHID</h5>
+            <p class="mb-1">Software Engineering Student | Aspiring Software Developer</p>
+            <small>Karachi, Pakistan &bull; bushrashahid732@gmail.com &bull; 0310-0113842</small>
+          </div>
+          <div class="resume-block">
+            <h6><i class="fa-solid fa-bullseye me-2"></i>Objective</h6>
+            <p>Motivated 2nd-year Software Engineering student seeking an internship to gain hands-on, practical exposure to the software industry. Brings three years of professional experience as a schoolteacher, with strong communication, organization, and problem-solving skills, alongside a growing foundation in programming, productivity tools, and applied AI.</p>
+          </div>
+          <div class="resume-block">
+            <h6><i class="fa-solid fa-graduation-cap me-2"></i>Education</h6>
+            <p class="mb-1"><strong>Bachelor of Software Engineering</strong> (2023 – Present) — Currently in 2nd Year</p>
+            <p class="mb-1"><small><strong>Coursework in Progress:</strong> Object-Oriented Programming (OOP), Data Structures &amp; Algorithms, Database Management Systems</small></p>
+            <p class="mb-0"><small><strong>Completed Coursework:</strong> Programming Fundamentals</small></p>
+          </div>
+          <div class="resume-block">
+            <h6><i class="fa-solid fa-briefcase me-2"></i>Professional Experience</h6>
+            <p class="mb-2"><strong>Primary School Teacher</strong> (2022 – 2025, Approx. 3 Years) — Deena Munawar Mistry Campus, Kolachi, South, Karachi</p>
+            <ul>
+              <li>Delivered daily lessons to primary-level students, adapting teaching methods and simplifying complex concepts.</li>
+              <li>Maintained 100% attendance in TCF's In-Service Training for Teachers (INSET) — Content and Pedagogy — 2024.</li>
+              <li>Nominated for the Best Annual Teacher Award for the 2024–2025 academic year.</li>
+              <li>Received Certificate of Appreciation for TCF's core values and behaviors, including sincerity and commitment (May 2024).</li>
+              <li>Managed classroom operations, communicated with parents and administration, and built transferable time-management &amp; multitasking skills.</li>
+            </ul>
+          </div>
+          <div class="resume-block">
+            <h6><i class="fa-solid fa-certificate me-2"></i>Certifications &amp; Training</h6>
+            <ul>
+              <li>Discover the Art of Prompting — Google, via Coursera (Aug 2026)</li>
+              <li>Introduction to AI — Google, via Coursera</li>
+              <li>Maximize Your Productivity with AI Tools — Google, via Coursera</li>
+              <li>Agile Project Management — Coursera</li>
+              <li>AI Fundamentals — Coursera</li>
+              <li>Web Development — Hunar Foundation (In Progress)</li>
+            </ul>
+          </div>
+          <div class="resume-block mb-0">
+            <h6><i class="fa-solid fa-star me-2"></i>Key Strengths &amp; Languages</h6>
+            <p class="mb-1">Fast learner, hardworking, punctual, works well in a team, takes direction from seniors, proven reliability.</p>
+            <p class="mb-0"><strong>Languages:</strong> Urdu (Native) | English (Intermediate)</p>
+          </div>
+        </div>
+        <div class="modal-footer border-secondary border-opacity-25">
+          <button type="button" class="btn-pill-light small" onclick="window.print()"><span class="arrow"><i class="fa-solid fa-print"></i></span>Print / Save PDF</button>
+          <button type="button" class="btn-pill-outline" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy toast -->
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index:1090">
+    <div id="copyToast" class="toast align-items-center text-bg-dark border border-info border-opacity-50" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body"><i class="fa-solid fa-check-circle text-info me-2"></i><span id="copyToastMsg">Copied to clipboard!</span></div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery 3.7.1 + Bootstrap 5 Bundle + Custom Script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
